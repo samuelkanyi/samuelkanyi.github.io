@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Samuel Kanyi — Mobile Engineer</title>
+    <meta
+      name="description"
+      content="Samuel Kanyi is a mobile engineer in Nairobi building Android, iOS and Flutter products, mostly in fintech."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://samuelkanyi.dev/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://samuelkanyi.dev/" />
+    <meta property="og:title" content="Samuel Kanyi — Mobile Engineer" />
+    <meta
+      property="og:description"
+      content="Mobile engineer in Nairobi building Android, iOS and Flutter products, mostly in fintech."
+    />
+    <meta property="og:image" content="https://samuelkanyi.dev/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Samuel Kanyi — mobile engineer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://samuelkanyi.dev/og.jpg" />
+
+    <script>
+      ;(() => {
+        const key = 'theme'
+        let theme = null
+        try {
+          theme = localStorage.getItem(key)
+        } catch {
+          // Storage may be blocked; fall back to the system preference.
+        }
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        }
+        document.documentElement.dataset.theme = theme
+        document.documentElement.style.colorScheme = theme
+        const meta = document.querySelector('meta[name="theme-color"]')
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#09090b' : '#ffffff')
+      })()
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-_DTwmwVy.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BUJc6ICh.css">
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <!-- GoatCounter — cookie-free visitor analytics (referrers, paths, countries).
+         Dashboard: https://samuelkanyi.goatcounter.com
+         If the GoatCounter account name differs, change the URL below and rebuild.
+         Localhost and private/LAN IPs are ignored by default, so LAN previews
+         never pollute the stats. -->
+    <script
+      data-goatcounter="https://samuelkanyi.goatcounter.com/count"
+      async
+      src="https://gc.zgo.at/count.js"
+    ></script>
+  </body>
+</html>
